@@ -22,6 +22,18 @@ pip install -e ".[dev]"
 pytest
 ```
 
+## Development checks
+
+Run the tests and Ruff checks from the project root:
+
+```bash
+python -m pytest -q
+python -m ruff check .
+python -m ruff format --check .
+```
+
+To apply formatting, run `python -m ruff format .`. In VS Code, use **Terminal > Run Task** to run the pytest and Ruff tasks.
+
 ## Data
 
 Raw data is not included. See [data/README.md](data/README.md) for sources and licences.
